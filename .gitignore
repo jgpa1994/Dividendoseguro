@@ -3,3 +3,4 @@ dist/
 .astro/
 *.xlsx
 scripts/informe_validacion.txt
+__pycache__/

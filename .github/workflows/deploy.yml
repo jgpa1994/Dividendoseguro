@@ -3,6 +3,8 @@ name: Publicar web
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "17 5 * * *"   # cada día ~06:17 (hora de Madrid en invierno): datos frescos de Google Sheets
   workflow_dispatch:
 
 permissions:
@@ -19,6 +21,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Datos desde Google Sheets
+        run: |
+          pip install openpyxl
+          python3 scripts/desde_sheets.py
+          cat scripts/informe_validacion.txt 2>/dev/null || true
       - uses: withastro/action@v3
         with:
           node-version: 22

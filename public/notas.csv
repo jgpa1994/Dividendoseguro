@@ -1,0 +1,121 @@
+TIKR,NOMBRE,NOTA,MODELO,LECTURA,PRECIO,PRECIO_COMPRA,VS_COMPRA,RPD,ACTUALIZADO
+AAPL,Apple,81,,Muy seguro,342.56,199.0,0.7214,0.0032,2026-11-19
+ABBV,AbbVie,65,,Seguro,,201.0,,,2026-11-23
+ABM,ABM Industries,66,,Seguro,,49.0,,,2026-11-23
+ABT,Abbott Laboratories,79,,Seguro,103.0,120.0,-0.1417,0.0245,2026-11-19
+ADC,Agree Realty,80,,Muy seguro,70.91,73.0,-0.0286,0.0459,2026-11-19
+ADM,Archer-Daniels-Midland,55,,Límite,,61.0,,,2026-11-23
+ADP,Automatic Data Processing,84,,Muy seguro,301.71,300.0,0.0057,0.0225,2026-11-19
+AEP,American Electric Power,65,,Seguro,125.14,123.0,0.0174,0.031,2026-11-19
+AFL,Aflac,84,,Muy seguro,124.32,105.0,0.184,0.0196,2026-11-19
+AMS:NN,NN Group,79,,Seguro,76.98,65.0,0.1843,0.054,2026-11-19
+AMS:UNA,Unilever,72,,Seguro,58.57,55.0,0.0649,0.033,2026-11-19
+AMT,American Tower,66,,Seguro,184.21,220.0,-0.1627,0.0389,2026-11-19
+APD,Air Products and Chemicals,65,,Seguro,297.1,280.0,0.0611,0.0244,2026-11-19
+ASML,ASML Holding,84,,Muy seguro,1168.0,695.73,0.6788,0.0064,2026-11-19
+AWR,American States Water,82,,Muy seguro,,85.0,,,2026-11-23
+BATS,British American Tobacco,55,,Límite,4401.0,4200.0,0.0479,0.0557,2026-11-19
+BDX,Becton Dickinson,57,,Límite,,205.0,,,2026-11-23
+BIP,Brookfield Infrastructure Partners,60,,Seguro,42.81,,,0.0425,2026-11-19
+BLK,BlackRock,74,,Seguro,1101.88,1127.0,-0.0223,0.0208,2026-11-19
+BME:ITX,Inditex,67,,Seguro,57.78,42.0,0.3757,0.0334,2026-11-19
+BME:LOG,Logista,60,,Seguro,36.48,35.0,0.0423,0.0587,2026-11-19
+BME:REP,Repsol,45,,No seguro,28.46,15.0,0.8973,0.0383,2026-11-19
+BME:VID,Vidrala,68,,Seguro,90.0,112.0,-0.1964,0.0189,2026-11-19
+BME:VIS,Viscofan,55,,Límite,54.7,65.0,-0.1585,0.057,2026-11-19
+BMY,Bristol Myers Squibb,65,,Seguro,58.8,62.49,-0.059,0.0429,2026-11-19
+CBSH,Commerce Bancshares,73,,Seguro,,54.0,,,2026-11-23
+CINF,Cincinnati Financial,78,,Seguro,,135.0,,,2026-11-23
+CL,Colgate-Palmolive,75,,Seguro,98.7,88.0,0.1216,0.0215,2026-11-19
+CME,CME Group,79,,Seguro,307.56,260.0,0.1829,0.0368,2026-11-19
+CSCO,Cisco Systems,76,,Seguro,90.64,57.5,0.5763,0.0185,2026-11-19
+CSL,Carlisle Companies,76,,Seguro,,384.0,,,2026-11-23
+CVS,CVS Health,37,,No seguro,80.88,72.0,0.1233,0.0329,2026-11-19
+CVX,Chevron,72,,Seguro,208.41,168.0,0.2405,0.0342,2026-11-19
+CWT,California Water Service,76,,Seguro,,54.0,,,2026-11-23
+DGE,Diageo,55,,Límite,1880.0,1800.0,0.0444,0.0201,2026-11-19
+DOV,Dover,66,,Seguro,,159.0,,,2026-11-23
+ED,Consolidated Edison,82,,Muy seguro,,95.0,,,2026-11-23
+EMR,Emerson Electric,76,,Seguro,150.95,85.0,0.7759,0.0158,2026-11-19
+ENG,Enagás,40,,No seguro,17.67,16.0,0.1044,0.0566,2026-11-19
+FRT,Federal Realty,69,,Seguro,110.27,115.0,-0.0411,0.0421,2026-11-19
+FUL,H.B. Fuller,47,,No seguro,,67.0,,,2026-11-23
+GD,General Dynamics,90,,Muy seguro,341.75,320.0,0.068,0.0186,2026-11-19
+GPC,Genuine Parts,50,,Límite,118.51,120.0,-0.0124,0.0359,2026-11-19
+GRC,Gorman-Rupp,69,,Seguro,,36.0,,,2026-11-23
+GWW,W.W. Grainger,85,,Muy seguro,,1230.0,,,2026-11-23
+HON,Honeywell,75,,Seguro,212.64,163.0,0.3045,0.0132,2026-11-22
+HRL,Hormel Foods,55,,Límite,23.54,25.0,-0.0584,0.0497,2026-11-19
+HSBA,HSBC Holdings,59,,Límite,1234.0,,,0.0506,2026-11-19
+HSY,Hershey,70,,Seguro,175.44,219.0,-0.1989,0.0331,2026-11-19
+HTO,H2O America,74,,Seguro,,58.0,,,2026-11-23
+IBE,Iberdrola,70,,Seguro,22.67,17.0,0.3335,0.0322,2026-11-19
+ITW,Illinois Tool Works,80,,Muy seguro,273.63,230.0,0.1897,0.0251,2026-11-19
+JNJ,Johnson & Johnson,83,,Muy seguro,270.47,190.0,0.4235,0.0198,2026-11-19
+JPM,JPMorgan Chase,85,,Muy seguro,310.53,260.0,0.1943,0.0213,2026-11-19
+KHC,Kraft Heinz,40,,No seguro,25.39,24.0,0.0579,0.063,2026-11-19
+KMB,Kimberly-Clark,54,,Límite,106.38,130.0,-0.1817,0.0481,2026-11-19
+KO,Coca-Cola,79,,Seguro,96.99,73.0,0.3286,0.0219,2026-11-19
+KPN,KPN,76,,Seguro,4.34,3.8,0.1432,0.046,2026-11-19
+LMT,Lockheed Martin,76,,Seguro,565.5,600.0,-0.0575,0.0244,2026-11-19
+LON:SHEL,Shell,60,,Seguro,3574.5,2900.0,0.2326,0.0333,2026-11-19
+LOW,Lowe's,71,,Seguro,220.77,250.0,-0.1169,0.0226,2026-11-19
+LYB,LyondellBasell,30,,No seguro,55.85,54.0,0.0343,0.0494,2026-11-19
+MAA,Mid-America Apartment,74,,Seguro,112.91,175.0,-0.3548,0.0542,2026-11-19
+MAIN,Main Street Capital,67,,Seguro,55.07,45.0,0.2238,0.079,2026-11-19
+MCD,McDonald's,75,,Seguro,273.24,282.0,-0.0311,0.0272,2026-11-19
+MDLZ,Mondelez International,63,,Seguro,66.28,64.0,0.0356,0.0314,2026-11-19
+MDT,Medtronic,63,,Seguro,100.07,89.96,0.1124,0.0288,2026-11-19
+MGEE,MGE Energy,90,,Muy seguro,,72.0,,,2026-11-23
+MMM,3M,40,,No seguro,177.99,110.0,0.6181,0.0175,2026-11-19
+MO,Altria,57,,Límite,,60.0,,,2026-11-23
+MSA,MSA Safety,65,,Seguro,,161.0,,,2026-11-23
+MSEX,Middlesex Water,76,,Seguro,,64.0,,,2026-11-23
+MSFT,Microsoft,80,,Seguro,484.52,514.27,-0.0578,0.0075,2026-11-19
+MZTI,Marzetti,71,,Seguro,,168.0,,,2026-11-23
+NDSN,Nordson,76,,Seguro,,257.0,,,2026-11-23
+NEE,NextEra Energy,80,,Seguro,83.45,,,0.0299,2026-11-19
+NFG,National Fuel Gas,77,,Seguro,,65.0,,,2026-11-23
+NKE,Nike,65,,Seguro,32.92,52.0,-0.3669,0.0498,2026-11-19
+NNN,NNN REIT,73,,Seguro,40.3,45.0,-0.1044,0.0615,2026-11-19
+NUE,Nucor,55,,Límite,,144.0,,,2026-11-23
+NWN,Northwest Natural,76,,Seguro,,40.0,,,2026-11-23
+NYSE:BF.B,Brown-Forman,68,,Seguro,29.92,35.0,-0.1451,0.0309,2026-11-19
+NYSE:GIS,General Mills,45,,No seguro,35.74,50.0,-0.2852,0.0683,2026-11-19
+NYSE:MKC,McCormick,55,,Límite,47.4,65.0,-0.2708,0.0405,2026-11-19
+O,Realty Income,85,,Muy seguro,58.03,70.0,-0.171,0.0561,2026-11-19
+PAYX,Paychex,84,,Muy seguro,112.63,110.0,0.0239,0.0423,2026-11-19
+PEP,PepsiCo,75,,Seguro,140.54,172.0,-0.1829,0.0421,2026-11-19
+PETS,Pets at Home,36,,No seguro,263.0,259.62,0.013,0.0281,2026-11-19
+PFE,Pfizer,50,,Límite,27.4,30.34,-0.097,0.0628,2026-11-19
+PG,Procter & Gamble,90,,Muy seguro,169.37,146.0,0.1601,0.0257,2026-11-19
+PH,Parker-Hannifin,79,,Seguro,,637.0,,,2026-11-23
+PNR,Pentair,72,,Seguro,,79.0,,,2026-11-23
+PPG,PPG Industries,66,,Seguro,,114.0,,,2026-11-23
+PSA,Public Storage,65,,Seguro,325.71,310.0,0.0507,0.0368,2026-11-19
+RED,Redeia,45,,No seguro,16.2,15.0,0.08,0.0506,2026-11-19
+RLI,RLI Corp,84,,Muy seguro,,22.0,,,2026-11-23
+RPM,RPM International,68,,Seguro,,113.0,,,2026-11-23
+SBUX,Starbucks,62,,Seguro,103.13,75.0,0.3751,0.0244,2026-11-19
+SCL,Stepan,42,,No seguro,,68.0,,,2026-11-23
+SPGI,S&P Global,80,,Seguro,439.57,520.0,-0.1547,0.0088,2026-11-19
+SWK,Stanley Black & Decker,45,,No seguro,,82.0,,,2026-11-23
+SYY,Sysco,77,,Seguro,,79.0,,,2026-11-23
+TGT,Target,52,,Límite,,121.0,,,2026-11-23
+TNC,Tennant,52,,Límite,,81.0,,,2026-11-23
+TR,Tootsie Roll,72,,Seguro,,32.0,,,2026-11-23
+TROW,T. Rowe Price,67,,Seguro,100.99,101.32,-0.0033,0.0515,2026-11-19
+TSM,TSMC,67,,Seguro,2000.0,132.85,14.0544,0.014,2026-11-19
+TXN,Texas Instruments,65,,Seguro,263.75,240.0,0.099,0.0231,2026-11-19
+UGI,UGI,53,,Límite,35.51,,,0.0422,2026-11-19
+UNH,UnitedHealth Group,62,,Seguro,339.85,391.0,-0.1308,0.0273,2026-11-19
+UPS,United Parcel Service,45,,No seguro,106.25,97.1,0.0943,0.0617,2026-11-19
+UVV,Universal Corp,44,,No seguro,,48.0,,,2026-11-23
+VZ,Verizon,61,,Seguro,46.48,42.0,0.1067,0.0609,2026-11-19
+WKL,Wolters Kluwer,85,,Muy seguro,85.88,148.0,-0.4197,0.0314,2026-11-19
+WMT,Walmart,88,,Muy seguro,,73.0,,,2026-11-23
+WPC,W. P. Carey,62,,Seguro,65.12,68.0,-0.0424,0.0584,2026-11-19
+XNYS:DLR,Digital Realty,55,,Límite,162.48,165.0,-0.0153,0.03,2026-11-19
+XOM,Exxon Mobil,74,,Seguro,159.99,131.0,0.2213,0.0268,2026-11-19
+ZTS,Zoetis,81,,Muy seguro,79.11,114.0,-0.3061,0.0268,2026-11-19
+xtse:ENB,Enbridge,70,,Seguro,65.54,64.0,0.0241,0.0592,2026-11-19
