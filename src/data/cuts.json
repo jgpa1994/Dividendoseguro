@@ -5,7 +5,7 @@
   "id": "pets",
   "nombre": "Pets at Home",
   "recorte": 0.431,
-  "notaPrevia": 36,
+  "notaPrevia": 36.0,
   "comentario": "Rebase a payout 50% (anunciado 31-mar-26). Div. anual 13,0p -> 7,4p"
  },
  {
@@ -14,7 +14,7 @@
   "id": "dge",
   "nombre": "Diageo",
   "recorte": 0.5,
-  "notaPrevia": 53,
+  "notaPrevia": 53.0,
   "comentario": "Algo sorpresa. Cambio de directiva. Hay que tenerlo en cuenta"
  },
  {
@@ -23,7 +23,7 @@
   "id": "lyb",
   "nombre": "LyondellBasell",
   "recorte": 0.5,
-  "notaPrevia": 40,
+  "notaPrevia": 40.0,
   "comentario": "Recorte previsto. Yield inicial 11%"
  }
 ]
