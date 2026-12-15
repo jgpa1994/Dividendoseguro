@@ -2,13 +2,9 @@
 
 Web estática (Astro) de dividendoseguro.com. Se publica sola en GitHub Pages con cada cambio en `main`.
 
-## Actualizar los datos desde el Excel
-```
-pip install openpyxl
-python3 scripts/exportar.py "RUTA/DIVIDENDOSEGURO_EXCEL_ULTIMA.xlsx"
-```
-Genera `src/data/*.json` y valida divisas y errores (si hay errores, no escribe nada). Después, sube los cambios a GitHub.
-El Excel **no** se sube al repositorio (es público).
+## Datos
+Los datos de `src/data/*.json` y `public/notas.csv` los genera y sube automáticamente un repositorio **privado**
+(metodología, cálculo y acceso a la hoja de datos). Este repositorio público solo contiene la web y los datos que se muestran en ella.
 
 ## Añadir novedades o editar descripciones
 - Editor visual: https://app.pagescms.org → entra con GitHub → repositorio `Dividendoseguro`.
