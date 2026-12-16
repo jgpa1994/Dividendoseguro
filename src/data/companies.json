@@ -5370,21 +5370,21 @@
   "nota": 79,
   "lectura": "Seguro",
   "racional": "19/11/26: Nota 75.0 -> 79.2 (modelo).",
-  "actualizado": "2026-11-19",
+  "actualizado": "2026-12-16",
   "proxima": "2027-02-17",
   "anosSubiendo": 53.0,
   "anosSinRecorte": 102.0,
-  "dividendo": 2.52,
+  "dividendo": 2.68,
   "divisaDividendo": "USD",
   "precio": 104.04,
   "divisaPrecio": "USD",
   "simbolo": "$",
   "simboloDiv": "$",
-  "dividendoCorr": 2.52,
-  "rpd": 0.0242,
+  "dividendoCorr": 2.68,
+  "rpd": 0.0258,
   "rpdMedia5": 0.02,
-  "precioCompra": 120.0,
-  "vsCompra": -0.133,
+  "precioCompra": 112.0,
+  "vsCompra": -0.0711,
   "metricas": {
    "payout": 0.6452,
    "payoutFcf": 0.5674,
@@ -5593,6 +5593,11 @@
     "fecha": "2026-11-19",
     "nota": 79,
     "comentario": "FV MS 115->103. Div fwd 0,63x4. Anos subiendo 102 (errata?) -> 12 segun Tweenvest (cuenta desde escision de AbbVie 2013). Nota 75.0 -> 79.2 (modelo)."
+   },
+   {
+    "fecha": "2026-12-16",
+    "nota": 79,
+    "comentario": "Dividendo FWD 2,52 -> 2,68 (+6,3%, 55.º año). Precio de compra 120 -> 112 (crecimiento, DCF y múltiplos). Nota sin cambios."
    }
   ]
  },
@@ -10467,21 +10472,21 @@
   "nota": 74,
   "lectura": "Seguro",
   "racional": "19/11/26: Nota 75.0 -> 74.2 (modelo).",
-  "actualizado": "2026-11-19",
+  "actualizado": "2026-12-16",
   "proxima": "2027-02-17",
   "anosSubiendo": 17.0,
   "anosSinRecorte": 28.0,
-  "dividendo": 6.12,
+  "dividendo": 6.14,
   "divisaDividendo": "USD",
   "precio": 116.66,
   "divisaPrecio": "USD",
   "simbolo": "$",
   "simboloDiv": "$",
-  "dividendoCorr": 6.12,
-  "rpd": 0.0525,
+  "dividendoCorr": 6.14,
+  "rpd": 0.0526,
   "rpdMedia5": 0.038,
-  "precioCompra": 175.0,
-  "vsCompra": -0.3334,
+  "precioCompra": 145.0,
+  "vsCompra": -0.1954,
   "metricas": {
    "payout": null,
    "payoutFcf": null,
@@ -10700,6 +10705,11 @@
     "fecha": "2026-11-19",
     "nota": 74,
     "comentario": "REIT. Sin informe Morningstar en Fiscal (solo IA): se mantiene FV 195. AFFO cayendo (8,16->7,79; 2026E 7,45). Div fwd 1,53x4. Nota 75.0 -> 74.2 (modelo)."
+   },
+   {
+    "fecha": "2026-12-16",
+    "nota": 74,
+    "comentario": "Dividendo FWD 6,12 -> 6,14 (+0,3%, 17 años). Precio de compra 175 -> 145 (media entre 130 prudente y 162 Weiss). FV Morningstar 195 pendiente de verificar."
    }
   ]
  },
