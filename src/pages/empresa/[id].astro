@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Gauge from '../../components/Gauge.astro';
 import Chart from '../../components/Chart.astro';
 import empresas from '../../data/companies.json';
+import Newsletter from '../../components/Newsletter.astro';
 import Entrada from '../../components/Entrada.astro';
 import { getEntry, render } from 'astro:content';
 import { entradasPublicadas } from '../../lib/entradas';
@@ -28,7 +29,7 @@ const resumen = e.lectura === 'Muy seguro' ? 'El dividendo está muy bien respal
   : e.lectura === 'Límite' ? 'Hay señales de tensión: el dividendo no está en peligro inmediato, pero el margen de seguridad es escaso.'
   : 'Riesgo elevado de que el dividendo se congele o se recorte.';
 ---
-<Base title={titulo} description={desc}>
+<Base title={titulo} description={desc} imagen={`/og/${e.id}.png`}>
   <div class="wrap">
     <div class="crumbs"><a href="/">Ranking</a> › <a href={`/?sector=${encodeURIComponent(e.sector)}#ranking`}>{e.sector}</a> › {e.nombre}</div>
     <div class="cohead">
@@ -134,6 +135,8 @@ const resumen = e.lectura === 'Muy seguro' ? 'El dividendo está muy bien respal
       La nota combina indicadores financieros (payout, deuda, cobertura, crecimiento) con la calidad del negocio y la política de dividendos.{' '}
       <a href="/metodologia/">Así calculamos la nota</a>. Información educativa, no es una recomendación de inversión.
     </div>
+
+    <section class="section"><Newsletter /></section>
 
     {sector.length > 0 && (
       <section class="section">

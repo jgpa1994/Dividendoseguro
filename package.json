@@ -6,10 +6,12 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview",
-    "exportar": "python3 scripts/exportar.py"
+    "preview": "astro preview"
   },
   "dependencies": {
-    "astro": "^7.4.13"
+    "@fontsource/manrope": "^5.3.2",
+    "astro": "^7.4.13",
+    "satori": "^0.67.1",
+    "sharp": "^0.35.6"
   }
 }

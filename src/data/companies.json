@@ -11,7 +11,6 @@
   "reit": false,
   "nota": 90,
   "lectura": "Muy seguro",
-  "racional": "19/11/26: Nota 90.0 -> 90.2 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 35.0,
@@ -228,13 +227,11 @@
   "historialNota": [
    {
     "fecha": "2026-03-23",
-    "nota": 90,
-    "comentario": null
+    "nota": 90
    },
    {
     "fecha": "2026-11-19",
-    "nota": 90,
-    "comentario": "FV MS 362->438. Div fwd 1,59x4. Nota 90.0 -> 90.2 (modelo)."
+    "nota": 90
    }
   ]
  },
@@ -250,7 +247,6 @@
   "reit": false,
   "nota": 90,
   "lectura": "Muy seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (90.4) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 49.0,
@@ -428,8 +424,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 90,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 90
    }
   ]
  },
@@ -445,7 +440,6 @@
   "reit": false,
   "nota": 90,
   "lectura": "Muy seguro",
-  "racional": "Decisión usuario v29",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 70.0,
@@ -675,23 +669,19 @@
   "historialNota": [
    {
     "fecha": "2025-09-22",
-    "nota": 94,
-    "comentario": null
+    "nota": 94
    },
    {
     "fecha": "2026-01-23",
-    "nota": 92,
-    "comentario": null
+    "nota": 92
    },
    {
     "fecha": "2026-11-19",
-    "nota": 92,
-    "comentario": "Anadido FY2026. FV MS 148->155. Modelo 81.2 vs nota 92.0 (-12%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 92
    },
    {
     "fecha": "2026-11-22",
-    "nota": 90,
-    "comentario": "v29: Decisión usuario v29 (92.0 -> 90)"
+    "nota": 90
    }
   ]
  },
@@ -707,7 +697,6 @@
   "reit": false,
   "nota": 88,
   "lectura": "Muy seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (87.7) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 53.0,
@@ -885,8 +874,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 88,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2016-FY2026."
+    "nota": 88
    }
   ]
  },
@@ -902,7 +890,6 @@
   "reit": false,
   "nota": 85,
   "lectura": "Muy seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (84.8) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 55.0,
@@ -1080,8 +1067,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 85,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 85
    }
   ]
  },
@@ -1097,7 +1083,6 @@
   "reit": false,
   "nota": 85,
   "lectura": "Muy seguro",
-  "racional": "Sube (decisión usuario)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 15.0,
@@ -1314,13 +1299,11 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 80,
-    "comentario": "Banco: no aplico margen operativo ni cobertura de intereses. FV MS 311->330. Div fwd 1,65x4 (subida oct-26). Modelo 91.7 vs nota 80.0 (+15%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 80
    },
    {
     "fecha": "2026-11-22",
-    "nota": 85,
-    "comentario": "v29: Sube (decisión usuario) (80.0 -> 85)"
+    "nota": 85
    }
   ]
  },
@@ -1336,7 +1319,6 @@
   "reit": true,
   "nota": 85,
   "lectura": "Muy seguro",
-  "racional": "Decisión usuario v29",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 30.0,
@@ -1553,18 +1535,15 @@
   "historialNota": [
    {
     "fecha": "2026-07-11",
-    "nota": 90,
-    "comentario": null
+    "nota": 90
    },
    {
     "fecha": "2026-11-19",
-    "nota": 90,
-    "comentario": "REIT. FV MS 75->74. Div fwd mensual 0,2715x12. Modelo 80.6 vs nota 90.3 (-11%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 90
    },
    {
     "fecha": "2026-11-22",
-    "nota": 85,
-    "comentario": "v29: Decisión usuario v29 (90.3 -> 85)"
+    "nota": 85
    }
   ]
  },
@@ -1580,7 +1559,6 @@
   "reit": false,
   "nota": 85,
   "lectura": "Muy seguro",
-  "racional": "19/11/26: Modelo 93.9 vs nota 85.0 (+10%): PENDIENTE DE REVISAR; nota sin cambios.",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 20.0,
@@ -1797,13 +1775,11 @@
   "historialNota": [
    {
     "fecha": "2026-02-26",
-    "nota": 85,
-    "comentario": null
+    "nota": 85
    },
    {
     "fecha": "2026-11-19",
-    "nota": 85,
-    "comentario": "Sin informe Morningstar en Fiscal (sin ADR en NYSE/Nasdaq): se mantienen FV/moat/stewardship/incertidumbre. Div fwd = consenso 2026 (2,70 EUR). Modelo 93.9 vs nota 85.0 (+10%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 85
    }
   ]
  },
@@ -1819,7 +1795,6 @@
   "reit": false,
   "nota": 84,
   "lectura": "Muy seguro",
-  "racional": "19/11/26: Nota 88.0 -> 84.1 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 51.0,
@@ -2049,23 +2024,19 @@
   "historialNota": [
    {
     "fecha": "2025-09-07",
-    "nota": 86,
-    "comentario": null
+    "nota": 86
    },
    {
     "fecha": "2025-09-18",
-    "nota": 87,
-    "comentario": null
+    "nota": 87
    },
    {
     "fecha": "2026-01-30",
-    "nota": 88,
-    "comentario": null
+    "nota": 88
    },
    {
     "fecha": "2026-11-19",
-    "nota": 84,
-    "comentario": "Anadido FY2026. Moat MS Wide->NARROW. FV MS 300->263. Nota 88.0 -> 84.1 (modelo)."
+    "nota": 84
    }
   ]
  },
@@ -2081,7 +2052,6 @@
   "reit": false,
   "nota": 84,
   "lectura": "Muy seguro",
-  "racional": "Nota = modelo (regla de años v29)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 44.0,
@@ -2298,18 +2268,15 @@
   "historialNota": [
    {
     "fecha": "2025-09-03",
-    "nota": 89,
-    "comentario": null
+    "nota": 89
    },
    {
     "fecha": "2026-11-19",
-    "nota": 88,
-    "comentario": "Fiscal solo tiene informe IA, sin Morningstar: se mantienen tus FV/moat/stewardship. Div fwd 0,61x4. Nota 80.0 -> 87.9 (modelo)."
+    "nota": 88
    },
    {
     "fecha": "2026-11-22",
-    "nota": 84,
-    "comentario": "v29: Nota = modelo (regla de años v29) (87.9 -> 84.4)"
+    "nota": 84
    }
   ]
  },
@@ -2325,7 +2292,6 @@
   "reit": false,
   "nota": 84,
   "lectura": "Muy seguro",
-  "racional": "19/11/26: Nota 83.6 -> 83.6 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 13.0,
@@ -2542,18 +2508,15 @@
   "historialNota": [
    {
     "fecha": "2026-01-20",
-    "nota": 81,
-    "comentario": null
+    "nota": 81
    },
    {
     "fecha": "2026-11-19",
-    "nota": 84,
-    "comentario": "Estimaciones 2026 act. FV MS 820->1800 EUR. Nota 81.1->83.6 (modelo)."
+    "nota": 84
    },
    {
     "fecha": "2026-11-19",
-    "nota": 84,
-    "comentario": "Reproceso: MN=margen operativo, FFO_INT=Ing.Propios/Int. Nota 83.6 -> 83.6 (modelo)."
+    "nota": 84
    }
   ]
  },
@@ -2569,7 +2532,6 @@
   "reit": false,
   "nota": 84,
   "lectura": "Muy seguro",
-  "racional": "19/11/26: Nota 77.0 -> 84.0 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 15.0,
@@ -2799,8 +2761,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 84,
-    "comentario": "Anadido FY2026 (mayo). Moat MS WIDE->NARROW, incertidumbre HIGH->MEDIUM. FV 122->110. Nota 77.0 -> 84.0 (modelo)."
+    "nota": 84
    }
   ]
  },
@@ -2816,7 +2777,6 @@
   "reit": false,
   "nota": 84,
   "lectura": "Muy seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (83.8) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 51.0,
@@ -2994,8 +2954,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 84,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 84
    }
   ]
  },
@@ -3011,7 +2970,6 @@
   "reit": false,
   "nota": 83,
   "lectura": "Muy seguro",
-  "racional": "19/11/26: Nota 85.0 -> 82.6 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 64.0,
@@ -3228,18 +3186,15 @@
   "historialNota": [
    {
     "fecha": "2025-01-25",
-    "nota": 85,
-    "comentario": null
+    "nota": 85
    },
    {
     "fecha": "2026-03-16",
-    "nota": 85,
-    "comentario": null
+    "nota": 85
    },
    {
     "fecha": "2026-11-19",
-    "nota": 83,
-    "comentario": "FV MS 190 sin cambios. Div fwd 1,34x4. Nota 85.0 -> 82.6 (modelo)."
+    "nota": 83
    }
   ]
  },
@@ -3255,7 +3210,6 @@
   "reit": false,
   "nota": 82,
   "lectura": "Muy seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (82.5) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 72.0,
@@ -3433,8 +3387,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 82,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 82
    }
   ]
  },
@@ -3450,7 +3403,6 @@
   "reit": false,
   "nota": 82,
   "lectura": "Muy seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (81.6) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 52.0,
@@ -3628,8 +3580,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 82,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 82
    }
   ]
  },
@@ -3645,7 +3596,6 @@
   "reit": false,
   "nota": 81,
   "lectura": "Muy seguro",
-  "racional": "19/11/26: Nota 81.0 -> 81.0 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 15.0,
@@ -3875,18 +3825,15 @@
   "historialNota": [
    {
     "fecha": "2025-09-23",
-    "nota": 82,
-    "comentario": null
+    "nota": 82
    },
    {
     "fecha": "2026-11-19",
-    "nota": 81,
-    "comentario": "Act. FY2026 (Tweenvest). FV MS 210->290. ROIC 2025 corregido (0,154->1,549). Nota 82.2->81.0 (modelo)."
+    "nota": 81
    },
    {
     "fecha": "2026-11-19",
-    "nota": 81,
-    "comentario": "Reproceso: MN=margen operativo, FFO_INT=Ing.Propios/Int (sin dato desde 2022). Nota 81.0 -> 81.0 (modelo)."
+    "nota": 81
    }
   ]
  },
@@ -3902,7 +3849,6 @@
   "reit": false,
   "nota": 81,
   "lectura": "Muy seguro",
-  "racional": "19/11/26: Nota 80.0 -> 81.1 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 13.0,
@@ -4119,18 +4065,15 @@
   "historialNota": [
    {
     "fecha": "2025-09-23",
-    "nota": 80,
-    "comentario": null
+    "nota": 80
    },
    {
     "fecha": "2026-04-21",
-    "nota": 80,
-    "comentario": null
+    "nota": 80
    },
    {
     "fecha": "2026-11-19",
-    "nota": 81,
-    "comentario": "FV MS 171->97 (fuerte rebaja). Incertidumbre MS MEDIUM->HIGH. Div fwd 0,53x4. Nota 80.0 -> 81.1 (modelo)."
+    "nota": 81
    }
   ]
  },
@@ -4146,7 +4089,6 @@
   "reit": true,
   "nota": 80,
   "lectura": "Muy seguro",
-  "racional": "Decisión usuario v29",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 13.0,
@@ -4363,18 +4305,15 @@
   "historialNota": [
    {
     "fecha": "2025-09-25",
-    "nota": 76,
-    "comentario": null
+    "nota": 76
    },
    {
     "fecha": "2026-11-19",
-    "nota": 76,
-    "comentario": "REIT: solo AFFO, dividendo y deuda (no BPA/FCF/MN/ROIC; tu FFO_INT se mantiene). Sin informe Morningstar. Div fwd mensual 0,271x12. Modelo 85.4 vs nota 76.1 (+12%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 76
    },
    {
     "fecha": "2026-11-22",
-    "nota": 80,
-    "comentario": "v29: Decisión usuario v29 (76.1 -> 80)"
+    "nota": 80
    }
   ]
  },
@@ -4390,7 +4329,6 @@
   "reit": false,
   "nota": 80,
   "lectura": "Muy seguro",
-  "racional": "Errata BPA 2025 corregida (10,49) (decisión usuario)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 63.0,
@@ -4607,18 +4545,15 @@
   "historialNota": [
    {
     "fecha": "2026-04-01",
-    "nota": 84,
-    "comentario": "SIN CAMBIOS"
+    "nota": 84
    },
    {
     "fecha": "2026-11-19",
-    "nota": 84,
-    "comentario": "FV MS 219->253. Div fwd 1,72x4 (subida ago-26). Modelo 72.3 vs nota 84.0 (-14%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 84
    },
    {
     "fecha": "2026-11-22",
-    "nota": 80,
-    "comentario": "v29: Errata BPA 2025 corregida (10,49) (decisión usuario) (84.0 -> 80)"
+    "nota": 80
    }
   ]
  },
@@ -4634,7 +4569,6 @@
   "reit": false,
   "nota": 80,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 85.0 -> 79.9 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 16.0,
@@ -4864,18 +4798,15 @@
   "historialNota": [
    {
     "fecha": "2025-01-26",
-    "nota": 85,
-    "comentario": null
+    "nota": 85
    },
    {
     "fecha": "2025-09-16",
-    "nota": 90,
-    "comentario": null
+    "nota": 90
    },
    {
     "fecha": "2026-11-19",
-    "nota": 80,
-    "comentario": "Anadido FY2026. Incertidumbre MS Medium->High. FCF 2027E cae por capex IA. Nota 85.0 -> 79.9 (modelo)."
+    "nota": 80
    }
   ]
  },
@@ -4891,7 +4822,6 @@
   "reit": false,
   "nota": 80,
   "lectura": "Seguro",
-  "racional": "Nota = modelo (regla de años v29)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 30.0,
@@ -5108,13 +5038,11 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 82,
-    "comentario": "Act. FY2024-2025 (fila 2024 estaba vacia). FV MS 74->90. Fusion anunciada con Dominion Energy. Nota 0.0 -> 81.6 (modelo). Antes no tenia nota (0)."
+    "nota": 82
    },
    {
     "fecha": "2026-11-22",
-    "nota": 80,
-    "comentario": "v29: Nota = modelo (regla de años v29) (81.6 -> 79.5)"
+    "nota": 80
    }
   ]
  },
@@ -5130,7 +5058,6 @@
   "reit": false,
   "nota": 80,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 85.0 -> 79.7 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 53.0,
@@ -5347,13 +5274,11 @@
   "historialNota": [
    {
     "fecha": "2026-05-02",
-    "nota": 85,
-    "comentario": null
+    "nota": 85
    },
    {
     "fecha": "2026-11-19",
-    "nota": 80,
-    "comentario": "FV MS 530->525. Incertidumbre LOW->MEDIUM. Div fwd 0,97x4. El pago de 22,05$ (jul-26) es la escision de Mobility, no dividendo. Nota 85.0 -> 79.7 (modelo)."
+    "nota": 80
    }
   ]
  },
@@ -5369,7 +5294,6 @@
   "reit": false,
   "nota": 79,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 75.0 -> 79.2 (modelo).",
   "actualizado": "2026-12-16",
   "proxima": "2027-02-17",
   "anosSubiendo": 53.0,
@@ -5586,18 +5510,15 @@
   "historialNota": [
    {
     "fecha": "2026-04-22",
-    "nota": 75,
-    "comentario": null
+    "nota": 75
    },
    {
     "fecha": "2026-11-19",
-    "nota": 79,
-    "comentario": "FV MS 115->103. Div fwd 0,63x4. Anos subiendo 102 (errata?) -> 12 segun Tweenvest (cuenta desde escision de AbbVie 2013). Nota 75.0 -> 79.2 (modelo)."
+    "nota": 79
    },
    {
     "fecha": "2026-12-16",
-    "nota": 79,
-    "comentario": "Dividendo FWD 2,52 -> 2,68 (+6,3%, 55.º año). Precio de compra 120 -> 112 (crecimiento, DCF y múltiplos). Nota sin cambios."
+    "nota": 79
    }
   ]
  },
@@ -5613,7 +5534,6 @@
   "reit": false,
   "nota": 79,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 80.0 -> 79.0 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 12.0,
@@ -5830,8 +5750,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 79,
-    "comentario": "FV MS 260->305. Capital allocation MS EXEMPLARY->STANDARD. Div fwd = consenso 2026 (ordinario 1,30x4 + extraordinario anual). Nota 80.0 -> 79.0 (modelo)."
+    "nota": 79
    }
   ]
  },
@@ -5847,7 +5766,6 @@
   "reit": false,
   "nota": 79,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 75.0 -> 78.8 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 64.0,
@@ -6064,28 +5982,23 @@
   "historialNota": [
    {
     "fecha": "2025-01-16",
-    "nota": 61,
-    "comentario": null
+    "nota": 61
    },
    {
     "fecha": "2025-02-23",
-    "nota": 79,
-    "comentario": null
+    "nota": 79
    },
    {
     "fecha": "2025-09-03",
-    "nota": 75,
-    "comentario": null
+    "nota": 75
    },
    {
     "fecha": "2026-04-02",
-    "nota": 75,
-    "comentario": null
+    "nota": 75
    },
    {
     "fecha": "2026-11-19",
-    "nota": 79,
-    "comentario": "FV MS 74->90. Div fwd 0,53x4. Nota 75.0 -> 78.8 (modelo)."
+    "nota": 79
    }
   ]
  },
@@ -6101,7 +6014,6 @@
   "reit": false,
   "nota": 79,
   "lectura": "Seguro",
-  "racional": "Nota = modelo (regla de años v29)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 4.0,
@@ -6292,18 +6204,15 @@
   "historialNota": [
    {
     "fecha": "2026-03-23",
-    "nota": 80,
-    "comentario": null
+    "nota": 80
    },
    {
     "fecha": "2026-11-19",
-    "nota": 76,
-    "comentario": "Sin informe Morningstar en Fiscal (sin ADR en NYSE/Nasdaq): se mantienen FV/moat/stewardship. Div fwd consenso 2026 (4,16 EUR). Aseguradora: FCF y cobertura de intereses poco significativos. Nota 80.0 -> 76.4 (modelo)."
+    "nota": 76
    },
    {
     "fecha": "2026-11-22",
-    "nota": 79,
-    "comentario": "v29: Nota = modelo (regla de años v29) (76.4 -> 78.7)"
+    "nota": 79
    }
   ]
  },
@@ -6319,7 +6228,6 @@
   "reit": false,
   "nota": 79,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (78.8) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 70.0,
@@ -6497,8 +6405,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 79,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2016-FY2026."
+    "nota": 79
    }
   ]
  },
@@ -6514,7 +6421,6 @@
   "reit": false,
   "nota": 78,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (78.3) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 66.0,
@@ -6692,8 +6598,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 78,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 78
    }
   ]
  },
@@ -6709,7 +6614,6 @@
   "reit": false,
   "nota": 77,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (76.6) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 56.0,
@@ -6887,8 +6791,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 77,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2016-FY2026."
+    "nota": 77
    }
   ]
  },
@@ -6904,7 +6807,6 @@
   "reit": false,
   "nota": 77,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (76.5) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 56.0,
@@ -7082,8 +6984,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 77,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2016-FY2026."
+    "nota": 77
    }
   ]
  },
@@ -7099,7 +7000,6 @@
   "reit": false,
   "nota": 76,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 81.0 -> 76.0 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 16.0,
@@ -7329,8 +7229,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 76,
-    "comentario": "Anadido FY2026 (julio). Incertidumbre MS MEDIUM->HIGH. FV 67->120. Nota 81.0 -> 76.0 (modelo)."
+    "nota": 76
    }
   ]
  },
@@ -7346,7 +7245,6 @@
   "reit": false,
   "nota": 76,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (75.7) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 50.0,
@@ -7524,8 +7422,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 76,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 76
    }
   ]
  },
@@ -7541,7 +7438,6 @@
   "reit": false,
   "nota": 76,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (76.0) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 58.0,
@@ -7719,8 +7615,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 76,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 76
    }
   ]
  },
@@ -7736,7 +7631,6 @@
   "reit": false,
   "nota": 76,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 70.0 -> 76.2 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 69.0,
@@ -7966,23 +7860,19 @@
   "historialNota": [
    {
     "fecha": "2025-02-06",
-    "nota": 73,
-    "comentario": "Q4 2025"
+    "nota": 73
    },
    {
     "fecha": "2025-09-08",
-    "nota": 64,
-    "comentario": null
+    "nota": 64
    },
    {
     "fecha": "2026-03-22",
-    "nota": 70,
-    "comentario": null
+    "nota": 70
    },
    {
     "fecha": "2026-11-19",
-    "nota": 76,
-    "comentario": "Anadido FY2026 (sept). FV MS 104->113. Div fwd 0,595x4 (subida nov-26). Nota 70.0 -> 76.2 (modelo)."
+    "nota": 76
    }
   ]
  },
@@ -7998,7 +7888,6 @@
   "reit": false,
   "nota": 76,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 70.0 -> 76.1 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 12.0,
@@ -8215,13 +8104,11 @@
   "historialNota": [
    {
     "fecha": "2026-04-15",
-    "nota": 70,
-    "comentario": "SIN CAMBIOS"
+    "nota": 70
    },
    {
     "fecha": "2026-11-19",
-    "nota": 76,
-    "comentario": "Sin informe Morningstar en Fiscal (sin ADR en NYSE). Div fwd consenso 2026 0,20 EUR. Nota 70.0 -> 76.1 (modelo)."
+    "nota": 76
    }
   ]
  },
@@ -8237,7 +8124,6 @@
   "reit": false,
   "nota": 76,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 75.0 -> 76.5 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 23.0,
@@ -8454,13 +8340,11 @@
   "historialNota": [
    {
     "fecha": "2026-04-26",
-    "nota": 75,
-    "comentario": null
+    "nota": 75
    },
    {
     "fecha": "2026-11-19",
-    "nota": 76,
-    "comentario": "FV MS 640->680. Div fwd 3,45x4. Nota 75.0 -> 76.5 (modelo)."
+    "nota": 76
    }
   ]
  },
@@ -8476,7 +8360,6 @@
   "reit": false,
   "nota": 76,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (76.0) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 51.0,
@@ -8654,8 +8537,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 76,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 76
    }
   ]
  },
@@ -8671,7 +8553,6 @@
   "reit": false,
   "nota": 76,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (75.7) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 62.0,
@@ -8849,8 +8730,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 76,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 76
    }
   ]
  },
@@ -8866,7 +8746,6 @@
   "reit": false,
   "nota": 76,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (76.0) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 71.0,
@@ -9044,8 +8923,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 76,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 76
    }
   ]
  },
@@ -9061,7 +8939,6 @@
   "reit": false,
   "nota": 75,
   "lectura": "Seguro",
-  "racional": "Decisión usuario v29",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 64.0,
@@ -9278,18 +9155,15 @@
   "historialNota": [
    {
     "fecha": "2025-09-27",
-    "nota": 84,
-    "comentario": null
+    "nota": 84
    },
    {
     "fecha": "2026-11-19",
-    "nota": 84,
-    "comentario": "Act. FY2025 + est. 2026. MN=margen operativo, FFO_INT=Ing.Propios/Int. Modelo 71.3 vs nota 84.0 (-15%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 84
    },
    {
     "fecha": "2026-11-22",
-    "nota": 75,
-    "comentario": "v29: Decisión usuario v29 (84.0 -> 75)"
+    "nota": 75
    }
   ]
  },
@@ -9305,7 +9179,6 @@
   "reit": false,
   "nota": 75,
   "lectura": "Seguro",
-  "racional": null,
   "actualizado": "2026-11-22",
   "proxima": "2027-02-20",
   "anosSubiendo": 15.0,
@@ -9522,8 +9395,7 @@
   "historialNota": [
    {
     "fecha": "2025-09-27",
-    "nota": 75,
-    "comentario": null
+    "nota": 75
    }
   ]
  },
@@ -9539,7 +9411,6 @@
   "reit": false,
   "nota": 75,
   "lectura": "Seguro",
-  "racional": "Sube (decisión usuario)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 50.0,
@@ -9756,18 +9627,15 @@
   "historialNota": [
    {
     "fecha": "2026-04-26",
-    "nota": 70,
-    "comentario": null
+    "nota": 70
    },
    {
     "fecha": "2026-11-19",
-    "nota": 70,
-    "comentario": "FV MS 300->270. Div fwd 1,86x4. Modelo 77.2 vs nota 70.1 (+10%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 70
    },
    {
     "fecha": "2026-11-22",
-    "nota": 75,
-    "comentario": "v29: Sube (decisión usuario) (70.1 -> 75)"
+    "nota": 75
    }
   ]
  },
@@ -9783,7 +9651,6 @@
   "reit": false,
   "nota": 75,
   "lectura": "Seguro",
-  "racional": "Decisión usuario v29",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 54.0,
@@ -10000,28 +9867,23 @@
   "historialNota": [
    {
     "fecha": "2025-02-26",
-    "nota": 76,
-    "comentario": null
+    "nota": 76
    },
    {
     "fecha": "2025-09-03",
-    "nota": 79,
-    "comentario": null
+    "nota": 79
    },
    {
     "fecha": "2026-02-03",
-    "nota": 84,
-    "comentario": null
+    "nota": 84
    },
    {
     "fecha": "2026-11-19",
-    "nota": 84,
-    "comentario": "Est. 2026 act. Capital allocation MS EXEMPLARY->STANDARD. FV 166->162. Mantengo tu BPA 2025 ajustado (8,14; Tweenvest GAAP 6,00). Modelo 74.5 vs nota 84.0 (-11%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 84
    },
    {
     "fecha": "2026-11-22",
-    "nota": 75,
-    "comentario": "v29: Decisión usuario v29 (84.0 -> 75)"
+    "nota": 75
    }
   ]
  },
@@ -10037,7 +9899,6 @@
   "reit": false,
   "nota": 74,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 80.0 -> 73.6 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 16.0,
@@ -10254,13 +10115,11 @@
   "historialNota": [
    {
     "fecha": "2025-09-27",
-    "nota": 73,
-    "comentario": null
+    "nota": 73
    },
    {
     "fecha": "2026-11-19",
-    "nota": 74,
-    "comentario": "FV MS 1.200->1.280. Div fwd 5,73x4. Nota 80.0 -> 73.6 (modelo)."
+    "nota": 74
    }
   ]
  },
@@ -10276,7 +10135,6 @@
   "reit": false,
   "nota": 74,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (73.8) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 28.0,
@@ -10454,8 +10312,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 74,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 74
    }
   ]
  },
@@ -10471,7 +10328,6 @@
   "reit": true,
   "nota": 74,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 75.0 -> 74.2 (modelo).",
   "actualizado": "2026-12-16",
   "proxima": "2027-02-17",
   "anosSubiendo": 17.0,
@@ -10688,28 +10544,23 @@
   "historialNota": [
    {
     "fecha": "2025-09-23",
-    "nota": 80,
-    "comentario": null
+    "nota": 80
    },
    {
     "fecha": "2026-06-03",
-    "nota": 75,
-    "comentario": null
+    "nota": 75
    },
    {
     "fecha": "2026-07-11",
-    "nota": 75,
-    "comentario": null
+    "nota": 75
    },
    {
     "fecha": "2026-11-19",
-    "nota": 74,
-    "comentario": "REIT. Sin informe Morningstar en Fiscal (solo IA): se mantiene FV 195. AFFO cayendo (8,16->7,79; 2026E 7,45). Div fwd 1,53x4. Nota 75.0 -> 74.2 (modelo)."
+    "nota": 74
    },
    {
     "fecha": "2026-12-16",
-    "nota": 74,
-    "comentario": "Dividendo FWD 6,12 -> 6,14 (+0,3%, 17 años). Precio de compra 175 -> 145 (media entre 130 prudente y 162 Weiss). FV Morningstar 195 pendiente de verificar."
+    "nota": 74
    }
   ]
  },
@@ -10725,7 +10576,6 @@
   "reit": false,
   "nota": 74,
   "lectura": "Seguro",
-  "racional": "Nota = modelo (regla de años v29)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 43.0,
@@ -10942,18 +10792,15 @@
   "historialNota": [
    {
     "fecha": "2026-03-23",
-    "nota": 65,
-    "comentario": null
+    "nota": 65
    },
    {
     "fecha": "2026-11-19",
-    "nota": 70,
-    "comentario": "FV MS 142->162. Div fwd 1,07x4 (subida nov-26). Nota 65.0 -> 70.3 (modelo)."
+    "nota": 70
    },
    {
     "fecha": "2026-11-22",
-    "nota": 74,
-    "comentario": "v29: Nota = modelo (regla de años v29) (70.3 -> 74.1)"
+    "nota": 74
    }
   ]
  },
@@ -10969,7 +10816,6 @@
   "reit": false,
   "nota": 73,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (72.6) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 57.0,
@@ -11147,8 +10993,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 73,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 73
    }
   ]
  },
@@ -11164,7 +11009,6 @@
   "reit": true,
   "nota": 73,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 71.0 -> 73.2 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 25.0,
@@ -11381,18 +11225,15 @@
   "historialNota": [
    {
     "fecha": "2025-09-25",
-    "nota": 76,
-    "comentario": null
+    "nota": 76
    },
    {
     "fecha": "2026-07-11",
-    "nota": 71,
-    "comentario": null
+    "nota": 71
    },
    {
     "fecha": "2026-11-19",
-    "nota": 73,
-    "comentario": "REIT. Sin informe Morningstar en Fiscal: se mantiene FV 49,25. Div fwd 0,62x4. Nota 71.0 -> 73.2 (modelo)."
+    "nota": 73
    }
   ]
  },
@@ -11408,7 +11249,6 @@
   "reit": false,
   "nota": 72,
   "lectura": "Seguro",
-  "racional": "Nota = modelo (regla de años v29)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 39.0,
@@ -11625,13 +11465,11 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 69,
-    "comentario": "FV MS 171->202. Div fwd 1,78x4. Nota 70.0 -> 69.1 (modelo)."
+    "nota": 69
    },
    {
     "fecha": "2026-11-22",
-    "nota": 72,
-    "comentario": "v29: Nota = modelo (regla de años v29) (69.1 -> 71.6)"
+    "nota": 72
    }
   ]
  },
@@ -11647,7 +11485,6 @@
   "reit": false,
   "nota": 72,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (72.0) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 50.0,
@@ -11825,8 +11662,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 72,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 72
    }
   ]
  },
@@ -11842,7 +11678,6 @@
   "reit": false,
   "nota": 72,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (72.2) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 22.0,
@@ -12020,8 +11855,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 72,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 72
    }
   ]
  },
@@ -12037,7 +11871,6 @@
   "reit": false,
   "nota": 72,
   "lectura": "Seguro",
-  "racional": "Nota = modelo (regla de años v29)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 1.0,
@@ -12254,18 +12087,15 @@
   "historialNota": [
    {
     "fecha": "2026-03-31",
-    "nota": 65,
-    "comentario": "POR FUSION"
+    "nota": 65
    },
    {
     "fecha": "2026-11-19",
-    "nota": 62,
-    "comentario": "FV MS 5.200 GBX convertido a EUR con tus tipos (60,97). Incertidumbre LOW->MEDIUM. Escision de Magnum Ice Cream (dic-2025). Div fwd consenso 2026 1,93 EUR. Nota 65.0 -> 62.2 (modelo)."
+    "nota": 62
    },
    {
     "fecha": "2026-11-22",
-    "nota": 72,
-    "comentario": "v29: Nota = modelo (regla de años v29) (62.2 -> 71.6)"
+    "nota": 72
    }
   ]
  },
@@ -12281,7 +12111,6 @@
   "reit": false,
   "nota": 71,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 70.0 -> 71.0 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 64.0,
@@ -12511,13 +12340,11 @@
   "historialNota": [
    {
     "fecha": "2026-04-22",
-    "nota": 70,
-    "comentario": null
+    "nota": 70
    },
    {
     "fecha": "2026-11-19",
-    "nota": 71,
-    "comentario": "FV MS 250->255. Div fwd 1,25x4. Nota 70.0 -> 71.0 (modelo)."
+    "nota": 71
    }
   ]
  },
@@ -12533,7 +12360,6 @@
   "reit": false,
   "nota": 71,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (70.9) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 29.0,
@@ -12711,8 +12537,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 71,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2016-FY2026."
+    "nota": 71
    }
   ]
  },
@@ -12728,7 +12553,6 @@
   "reit": false,
   "nota": 70,
   "lectura": "Seguro",
-  "racional": "19/11/26: Modelo 59.2 vs nota 70.0 (-15%): PENDIENTE DE REVISAR; nota sin cambios.",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 28.0,
@@ -12945,8 +12769,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 70,
-    "comentario": "FV MS 54 USD x 1,36 USD/CAD (tipo aprox. de hoy; no hay CAD en TABLAS APOYO) = 73,4 CAD (antes 67). Div fwd 0,97x4 CAD. Modelo 59.2 vs nota 70.0 (-15%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 70
    }
   ]
  },
@@ -12962,7 +12785,6 @@
   "reit": false,
   "nota": 70,
   "lectura": "Seguro",
-  "racional": "19/11/26: Modelo 46.4 vs nota 70.0 (-34%): PENDIENTE DE REVISAR; nota sin cambios.",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 14.0,
@@ -13179,13 +13001,11 @@
   "historialNota": [
    {
     "fecha": "2026-02-09",
-    "nota": 70,
-    "comentario": null
+    "nota": 70
    },
    {
     "fecha": "2026-11-19",
-    "nota": 70,
-    "comentario": "Est. 2026 act. FV 210->230. Tweenvest: 0 anos subiendo (2025 igual que 2024). Modelo 46.4 vs nota 70.0 (-34%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 70
    }
   ]
  },
@@ -13201,7 +13021,6 @@
   "reit": false,
   "nota": 70,
   "lectura": "Seguro",
-  "racional": "19/11/26: Modelo 57.9 vs nota 70.0 (-17%): PENDIENTE DE REVISAR; nota sin cambios.",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 14.0,
@@ -13418,18 +13237,15 @@
   "historialNota": [
    {
     "fecha": "2025-10-08",
-    "nota": 70,
-    "comentario": null
+    "nota": 70
    },
    {
     "fecha": "2026-03-31",
-    "nota": 70,
-    "comentario": "REVISAR ANTES 2027 --> PLAN ESTRategico"
+    "nota": 70
    },
    {
     "fecha": "2026-11-19",
-    "nota": 70,
-    "comentario": "Sin informe Morningstar en Fiscal (no hay ADR en NYSE). Se mantienen FV/moat/stewardship. Div fwd consenso 2026 0,73 EUR. Modelo 57.9 vs nota 70.0 (-17%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 70
    }
   ]
  },
@@ -13445,7 +13261,6 @@
   "reit": true,
   "nota": 69,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 67.0 -> 69.4 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 59.0,
@@ -13662,18 +13477,15 @@
   "historialNota": [
    {
     "fecha": "2025-09-25",
-    "nota": 105,
-    "comentario": null
+    "nota": 105
    },
    {
     "fecha": "2026-07-11",
-    "nota": 67,
-    "comentario": null
+    "nota": 67
    },
    {
     "fecha": "2026-11-19",
-    "nota": 69,
-    "comentario": "REIT. FV MS 120->145. Div fwd 1,16x4 (59 anos subiendo). AFFO 2026E de Tweenvest (5,69) descartado por incoherente. Nota 67.0 -> 69.4 (modelo)."
+    "nota": 69
    }
   ]
  },
@@ -13689,7 +13501,6 @@
   "reit": false,
   "nota": 69,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (68.9) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 53.0,
@@ -13867,8 +13678,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 69,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 69
    }
   ]
  },
@@ -13884,7 +13694,6 @@
   "reit": false,
   "nota": 68,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 70.0 -> 67.8 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 36.0,
@@ -14114,13 +13923,11 @@
   "historialNota": [
    {
     "fecha": "2026-06-06",
-    "nota": 70,
-    "comentario": null
+    "nota": 70
    },
    {
     "fecha": "2026-11-19",
-    "nota": 68,
-    "comentario": "Anadido FY2026 (abril). FV MS 37->35. Div fwd 0,231x4. Nota 70.0 -> 67.8 (modelo)."
+    "nota": 68
    }
   ]
  },
@@ -14136,7 +13943,6 @@
   "reit": false,
   "nota": 68,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (67.7) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 52.0,
@@ -14314,8 +14120,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 68,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2016-FY2026."
+    "nota": 68
    }
   ]
  },
@@ -14331,7 +14136,6 @@
   "reit": false,
   "nota": 68,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 70.0 -> 67.5 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 8.0,
@@ -14548,8 +14352,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 68,
-    "comentario": "Sin informe Morningstar (valores con * son tuyos, se mantienen). Div fwd = consenso 2026 (1,70 EUR). Mantengo tus BPA/FCF 2023-2025. Nota 70.0 -> 67.5 (modelo)."
+    "nota": 68
    }
   ]
  },
@@ -14565,7 +14368,6 @@
   "reit": false,
   "nota": 67,
   "lectura": "Seguro",
-  "racional": "Nota = modelo (regla de años v29)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 5.0,
@@ -14795,13 +14597,11 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 65,
-    "comentario": "Sin informe Morningstar en Fiscal. Div fwd = consenso FY2026 (1,93 EUR, se paga en 2027). Ano fiscal cierra en enero. Nota 66.6 -> 64.9 (modelo)."
+    "nota": 65
    },
    {
     "fecha": "2026-11-22",
-    "nota": 67,
-    "comentario": "v29: Nota = modelo (regla de años v29) (64.9 -> 67.4)"
+    "nota": 67
    }
   ]
  },
@@ -14817,7 +14617,6 @@
   "reit": false,
   "nota": 67,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 65.0 -> 66.5 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 15.0,
@@ -15034,8 +14833,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 66,
-    "comentario": "BDC: se mantiene tu FFO_INT. Sin informe Morningstar. Div fwd consenso 4,35 (mensual 0,265 + suplementarios). Nota 65.0 -> 66.5 (modelo)."
+    "nota": 66
    }
   ]
  },
@@ -15051,7 +14849,6 @@
   "reit": false,
   "nota": 67,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 67.4 -> 67.4 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 40.0,
@@ -15268,18 +15065,15 @@
   "historialNota": [
    {
     "fecha": "2025-09-04",
-    "nota": 70,
-    "comentario": null
+    "nota": 70
    },
    {
     "fecha": "2026-11-19",
-    "nota": 67,
-    "comentario": "Anadido FY2025. Crec. BPA 1a cae a 0,4%. FV MS 113->116. Nota 68.6->67.4 (modelo)."
+    "nota": 67
    },
    {
     "fecha": "2026-11-19",
-    "nota": 67,
-    "comentario": "Reproceso: MN=margen operativo. Nota 67.4 -> 67.4 (modelo)."
+    "nota": 67
    }
   ]
  },
@@ -15295,7 +15089,6 @@
   "reit": false,
   "nota": 67,
   "lectura": "Seguro",
-  "racional": "19/11/26: Modelo 71.1 vs nota 66.7 (+7%): PENDIENTE DE REVISAR; nota sin cambios.",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 3.0,
@@ -15512,8 +15305,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 67,
-    "comentario": "Act. FY2025 en TWD (como la fila 2024). FV y dividendo previsto SIN tocar por conflicto de divisas (ver decisiones). FV MS ADR = 534 USD. Modelo 71.1 vs nota 66.7 (+7%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 67
    }
   ]
  },
@@ -15529,7 +15321,6 @@
   "reit": false,
   "nota": 66,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (66.4) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 58.0,
@@ -15707,8 +15498,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 66,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 66
    }
   ]
  },
@@ -15724,7 +15514,6 @@
   "reit": true,
   "nota": 66,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 64.7 -> 66.3 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 14.0,
@@ -15941,13 +15730,11 @@
   "historialNota": [
    {
     "fecha": "2026-07-11",
-    "nota": 65,
-    "comentario": null
+    "nota": 65
    },
    {
     "fecha": "2026-11-19",
-    "nota": 66,
-    "comentario": "REIT (solo AFFO/dividendo/deuda). FV MS 225 sin cambios. Div fwd 1,79x4. Nota 64.7 -> 66.3 (modelo)."
+    "nota": 66
    }
   ]
  },
@@ -15963,7 +15750,6 @@
   "reit": false,
   "nota": 66,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (65.8) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 71.0,
@@ -16141,8 +15927,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 66,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 66
    }
   ]
  },
@@ -16158,7 +15943,6 @@
   "reit": false,
   "nota": 66,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (65.8) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 55.0,
@@ -16336,8 +16120,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 66,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 66
    }
   ]
  },
@@ -16353,7 +16136,6 @@
   "reit": false,
   "nota": 65,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (65.5) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 13.0,
@@ -16531,8 +16313,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 65,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 65
    }
   ]
  },
@@ -16548,7 +16329,6 @@
   "reit": false,
   "nota": 65,
   "lectura": "Seguro",
-  "racional": "Decisión usuario v29",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 16.0,
@@ -16765,13 +16545,11 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 59,
-    "comentario": "FV MS 131->136. Div fwd 0,97x4 (subida nov-26). FCF negativo estructural por plan capex 100.000M$. Modelo 71.4 vs nota 59.0 (+21%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 59
    },
    {
     "fecha": "2026-11-22",
-    "nota": 65,
-    "comentario": "v29: Decisión usuario v29 (59.0 -> 65)"
+    "nota": 65
    }
   ]
  },
@@ -16787,7 +16565,6 @@
   "reit": false,
   "nota": 65,
   "lectura": "Seguro",
-  "racional": "Decisión usuario v29",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 44.0,
@@ -17017,23 +16794,19 @@
   "historialNota": [
    {
     "fecha": "2025-09-01",
-    "nota": 73,
-    "comentario": "NO RECUERDOBIEN LA FECHA. SE ASUME"
+    "nota": 73
    },
    {
     "fecha": "2026-02-23",
-    "nota": 60,
-    "comentario": null
+    "nota": 60
    },
    {
     "fecha": "2026-11-19",
-    "nota": 60,
-    "comentario": "Anadido FY2026 (sept). FV MS 309->325. FCF negativo 2024-25 por megaproyectos; 2026 vuelve a positivo. Modelo 67.8 vs nota 60.0 (+13%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 60
    },
    {
     "fecha": "2026-11-22",
-    "nota": 65,
-    "comentario": "v29: Decisión usuario v29 (60.0 -> 65)"
+    "nota": 65
    }
   ]
  },
@@ -17049,7 +16822,6 @@
   "reit": false,
   "nota": 65,
   "lectura": "Seguro",
-  "racional": "Fin de patentes",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 19.0,
@@ -17266,28 +17038,23 @@
   "historialNota": [
    {
     "fecha": "2025-04-29",
-    "nota": 66,
-    "comentario": null
+    "nota": 66
    },
    {
     "fecha": "2025-09-07",
-    "nota": 66,
-    "comentario": null
+    "nota": 66
    },
    {
     "fecha": "2026-11-19",
-    "nota": 65,
-    "comentario": "Estimaciones 2026 act. FV MS 66->70. Modelo 75.2 vs nota 64.9 (+16%): PENDIENTE. Nota sin cambios."
+    "nota": 65
    },
    {
     "fecha": "2026-11-19",
-    "nota": 65,
-    "comentario": "Reproceso MN/FFO_INT. Modelo 76.5 vs nota 64.9 (+18%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 65
    },
    {
     "fecha": "2026-11-22",
-    "nota": 65,
-    "comentario": "v29: Fin de patentes (64.9 -> 65)"
+    "nota": 65
    }
   ]
  },
@@ -17303,7 +17070,6 @@
   "reit": false,
   "nota": 65,
   "lectura": "Seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (65.2) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 26.0,
@@ -17481,8 +17247,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 65,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 65
    }
   ]
  },
@@ -17498,7 +17263,6 @@
   "reit": false,
   "nota": 65,
   "lectura": "Seguro",
-  "racional": "19/11/26: Modelo 53.9 vs nota 65.0 (-17%): PENDIENTE DE REVISAR; nota sin cambios.",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 24.0,
@@ -17728,13 +17492,11 @@
   "historialNota": [
    {
     "fecha": "2026-04-28",
-    "nota": 65,
-    "comentario": "RECORTE DE SEGURIDAD Y PRECIO OBJETIVO DADA INESTIBILIDAD Y ULTIMOS RESULTADOS"
+    "nota": 65
    },
    {
     "fecha": "2026-11-19",
-    "nota": 65,
-    "comentario": "Anadido FY2026 (mayo). MS rebaja moat WIDE->NARROW, capital allocation EXEMPLARY->STANDARD y FV 97->52,5 (-44%). Div fwd 0,41x4. Modelo 53.9 vs nota 65.0 (-17%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 65
    }
   ]
  },
@@ -17750,7 +17512,6 @@
   "reit": true,
   "nota": 65,
   "lectura": "Seguro",
-  "racional": "19/11/26: Modelo 55.0 vs nota 65.0 (-15%): PENDIENTE DE REVISAR; nota sin cambios.",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 0.0,
@@ -17967,18 +17728,15 @@
   "historialNota": [
    {
     "fecha": "2025-09-25",
-    "nota": 70,
-    "comentario": null
+    "nota": 70
    },
    {
     "fecha": "2026-07-11",
-    "nota": 65,
-    "comentario": null
+    "nota": 65
    },
    {
     "fecha": "2026-11-19",
-    "nota": 65,
-    "comentario": "REIT. FV MS 316->374. Dividendo congelado en 3$ trimestrales desde 2023 (Tweenvest 0 anos subiendo). Modelo 55.0 vs nota 65.0 (-15%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 65
    }
   ]
  },
@@ -17994,7 +17752,6 @@
   "reit": false,
   "nota": 65,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 70.0 -> 64.9 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 22.0,
@@ -18211,18 +17968,15 @@
   "historialNota": [
    {
     "fecha": "2025-09-18",
-    "nota": 65,
-    "comentario": null
+    "nota": 65
    },
    {
     "fecha": "2026-04-28",
-    "nota": 70,
-    "comentario": "SIN CAMBIOS"
+    "nota": 70
    },
    {
     "fecha": "2026-11-19",
-    "nota": 65,
-    "comentario": "FV MS 260->325. Div fwd 1,52x4 (subida oct-26). Nota 70.0 -> 64.9 (modelo)."
+    "nota": 65
    }
   ]
  },
@@ -18238,7 +17992,6 @@
   "reit": false,
   "nota": 63,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 60.0 -> 63.4 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 12.0,
@@ -18455,13 +18208,11 @@
   "historialNota": [
    {
     "fecha": "2026-02-17",
-    "nota": 60,
-    "comentario": "REBAJA TRAS ULTIMOS RESULTADOS"
+    "nota": 60
    },
    {
     "fecha": "2026-11-19",
-    "nota": 63,
-    "comentario": "FV MS 73->77. Div fwd 0,52x4. BPA 2025 GAAP 1,89 (caida por cacao/deterioros); estimado 2026 3,45. Nota 60.0 -> 63.4 (modelo)."
+    "nota": 63
    }
   ]
  },
@@ -18477,7 +18228,6 @@
   "reit": false,
   "nota": 63,
   "lectura": "Seguro",
-  "racional": "Sube: deuda a la baja y 49 años subiendo (decisión usuario: subir)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 49.0,
@@ -18707,13 +18457,11 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 56,
-    "comentario": "Act. FY2024-2026 (fila 2024 estaba vacia). Moat MS WIDE->NARROW. Modelo 65.5 vs nota 56.2 (+16%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 56
    },
    {
     "fecha": "2026-11-22",
-    "nota": 63,
-    "comentario": "v29: Sube: deuda a la baja y 49 años subiendo (decisión usuario: subir) (56.2 -> 63)"
+    "nota": 63
    }
   ]
  },
@@ -18729,7 +18477,6 @@
   "reit": false,
   "nota": 62,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 60.1 -> 62.4 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 17.0,
@@ -18959,13 +18706,11 @@
   "historialNota": [
    {
     "fecha": "2025-10-04",
-    "nota": 60,
-    "comentario": null
+    "nota": 60
    },
    {
     "fecha": "2026-11-19",
-    "nota": 62,
-    "comentario": "Anadidos FY2025 y FY2026. FV MS 87->89. Nota 60.1 -> 62.4 (modelo)."
+    "nota": 62
    }
   ]
  },
@@ -18981,7 +18726,6 @@
   "reit": false,
   "nota": 62,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 60.0 -> 61.8 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 16.0,
@@ -19198,13 +18942,11 @@
   "historialNota": [
    {
     "fecha": "2026-06-03",
-    "nota": 60,
-    "comentario": null
+    "nota": 60
    },
    {
     "fecha": "2026-11-19",
-    "nota": 62,
-    "comentario": "FV MS 427->475. Div fwd 2,32x4. Nota 60.0 -> 61.8 (modelo)."
+    "nota": 62
    }
   ]
  },
@@ -19220,7 +18962,6 @@
   "reit": true,
   "nota": 62,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 60.0 -> 61.8 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 1.0,
@@ -19437,23 +19178,19 @@
   "historialNota": [
    {
     "fecha": "2025-09-19",
-    "nota": 53,
-    "comentario": null
+    "nota": 53
    },
    {
     "fecha": "2026-02-18",
-    "nota": 60,
-    "comentario": null
+    "nota": 60
    },
    {
     "fecha": "2026-07-11",
-    "nota": 60,
-    "comentario": null
+    "nota": 60
    },
    {
     "fecha": "2026-11-19",
-    "nota": 62,
-    "comentario": "REIT. Sin informe Morningstar en Fiscal (se mantiene FV 70). Div fwd 0,95x4 (sube cada trimestre). Tweenvest: 1 ano subiendo (recorte nov-2023 por escision NLOP). Nota 60.0 -> 61.8 (modelo)."
+    "nota": 62
    }
   ]
  },
@@ -19469,7 +19206,6 @@
   "reit": false,
   "nota": 61,
   "lectura": "Seguro",
-  "racional": "19/11/26: Nota 60.0 -> 61.4 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 19.0,
@@ -19686,13 +19422,11 @@
   "historialNota": [
    {
     "fecha": "2026-04-21",
-    "nota": 60,
-    "comentario": null
+    "nota": 60
    },
    {
     "fecha": "2026-11-19",
-    "nota": 61,
-    "comentario": "FV MS 53->54. Incertidumbre MS MEDIUM->HIGH. Div fwd 0,7075x4. Nota 60.0 -> 61.4 (modelo)."
+    "nota": 61
    }
   ]
  },
@@ -19708,7 +19442,6 @@
   "reit": false,
   "nota": 60,
   "lectura": "Seguro",
-  "racional": "19/11/26: Modelo 44.8 vs nota 60.0 (-25%): PENDIENTE DE REVISAR; nota sin cambios.",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 5.0,
@@ -19925,8 +19658,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 60,
-    "comentario": "Act. FY2025 + est. 2026. Sin informe Morningstar en Fiscal.ai (FV y cualitativos sin cambios). Tweenvest da solo 5 anos subiendo (ajuste 2020 por escision BIPC). Modelo 44.8 vs nota 60.0 (-25%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 60
    }
   ]
  },
@@ -19942,7 +19674,6 @@
   "reit": false,
   "nota": 60,
   "lectura": "Seguro",
-  "racional": "12 años subiendo (decisión usuario)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 12.0,
@@ -20172,18 +19903,15 @@
   "historialNota": [
    {
     "fecha": "2026-07-06",
-    "nota": 70,
-    "comentario": "SIN CAMBIOS"
+    "nota": 70
    },
    {
     "fecha": "2026-11-19",
-    "nota": 70,
-    "comentario": "Anadido FY2026 (sept). Sin informe Morningstar (valores con * tuyos). Div fwd consenso 2,14 EUR. Margen operativo ~2% es normal en distribucion. Modelo 55.3 vs nota 70.0 (-21%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 70
    },
    {
     "fecha": "2026-11-22",
-    "nota": 60,
-    "comentario": "v29: 12 años subiendo (decisión usuario) (70.0 -> 60)"
+    "nota": 60
    }
   ]
  },
@@ -20199,7 +19927,6 @@
   "reit": false,
   "nota": 60,
   "lectura": "Seguro",
-  "racional": "Decisión usuario v29",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 5.0,
@@ -20416,13 +20143,11 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 51,
-    "comentario": "Act. FY2025 + est. 2026. FV MS ADR 101 USD = 50,5 USD/accion x 75,03 (tu tabla USD/GBX) = 3.789 GBX. Div fwd = consenso 2026 (USD). Modelo 63.2 vs nota 51.0 (+24%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 51
    },
    {
     "fecha": "2026-11-22",
-    "nota": 60,
-    "comentario": "v29: Decisión usuario v29 (51.0 -> 60)"
+    "nota": 60
    }
   ]
  },
@@ -20438,7 +20163,6 @@
   "reit": false,
   "nota": 59,
   "lectura": "Límite",
-  "racional": "Nota = modelo (regla de años v29)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 5.0,
@@ -20655,13 +20379,11 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 54,
-    "comentario": "Act. FY2024-2025 (fila 2024 estaba vacia). FV MS ADR 107 USD / 5 = 21,40 USD por accion. Moat NONE->NARROW. Div fwd = consenso 2026 (USD). Nota 0.0 -> 54.2 (modelo). Antes no tenia nota (0)."
+    "nota": 54
    },
    {
     "fecha": "2026-11-22",
-    "nota": 59,
-    "comentario": "v29: Nota = modelo (regla de años v29) (54.2 -> 58.9)"
+    "nota": 59
    }
   ]
  },
@@ -20677,7 +20399,6 @@
   "reit": false,
   "nota": 57,
   "lectura": "Límite",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (57.0) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 55.0,
@@ -20855,8 +20576,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 57,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2016-FY2026."
+    "nota": 57
    }
   ]
  },
@@ -20872,7 +20592,6 @@
   "reit": false,
   "nota": 57,
   "lectura": "Límite",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (57.3) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 16.0,
@@ -21050,8 +20769,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 57,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 57
    }
   ]
  },
@@ -21067,7 +20785,6 @@
   "reit": false,
   "nota": 55,
   "lectura": "Límite",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (55.5) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 51.0,
@@ -21245,8 +20962,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 55,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 55
    }
   ]
  },
@@ -21262,7 +20978,6 @@
   "reit": false,
   "nota": 55,
   "lectura": "Límite",
-  "racional": "19/11/26: Modelo 46.0 vs nota 55.0 (-16%): PENDIENTE DE REVISAR; nota sin cambios.",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 8.0,
@@ -21479,13 +21194,11 @@
   "historialNota": [
    {
     "fecha": "2026-03-22",
-    "nota": 55,
-    "comentario": null
+    "nota": 55
    },
    {
     "fecha": "2026-11-19",
-    "nota": 55,
-    "comentario": "FV MS ADR 63$ x 75,03 = 4.727 GBX (antes 4.600). Div fwd 0,6126x4 en GBP. Modelo 46.0 vs nota 55.0 (-16%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 55
    }
   ]
  },
@@ -21501,7 +21214,6 @@
   "reit": false,
   "nota": 55,
   "lectura": "Límite",
-  "racional": "Se mantiene 55 tras recorte (decisión usuario)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 0.0,
@@ -21731,23 +21443,19 @@
   "historialNota": [
    {
     "fecha": "2025-09-22",
-    "nota": 63,
-    "comentario": null
+    "nota": 63
    },
    {
     "fecha": "2026-02-09",
-    "nota": 53,
-    "comentario": null
+    "nota": 53
    },
    {
     "fecha": "2026-11-19",
-    "nota": 53,
-    "comentario": "Anadido FY2026 (junio) convertido USD->GBP con tu 0,7503. RECORTE de dividendo (~-50%). FV MS 2.125->2.000 GBX. Modelo 58.4 vs nota 53.0 (+10%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 53
    },
    {
     "fecha": "2026-11-22",
-    "nota": 55,
-    "comentario": "v29: Se mantiene 55 tras recorte (decisión usuario) (53.0 -> 55)"
+    "nota": 55
    }
   ]
  },
@@ -21763,7 +21471,6 @@
   "reit": true,
   "nota": 55,
   "lectura": "Límite",
-  "racional": "Dividendo congelado desde 2022 (decisión usuario)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 0.0,
@@ -21980,13 +21687,11 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 60,
-    "comentario": "REIT. FV MS 180->190. Dividendo congelado en 1,22$ desde 2022 (Tweenvest 0 anos subiendo). Modelo 41.4 vs nota 60.0 (-31%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 60
    },
    {
     "fecha": "2026-11-22",
-    "nota": 55,
-    "comentario": "v29: Dividendo congelado desde 2022 (decisión usuario) (60.0 -> 55)"
+    "nota": 55
    }
   ]
  },
@@ -22002,7 +21707,6 @@
   "reit": false,
   "nota": 55,
   "lectura": "Límite",
-  "racional": "19/11/26: Nota 50.0 -> 54.7 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 60.0,
@@ -22219,13 +21923,11 @@
   "historialNota": [
    {
     "fecha": "2026-03-03",
-    "nota": 50,
-    "comentario": null
+    "nota": 50
    },
    {
     "fecha": "2026-11-19",
-    "nota": 55,
-    "comentario": "FV MS 28->26,5. Div fwd 0,2925x4. BPA 2025 0,87 (deterioros); FY2026 (oct) aun no publicado en Tweenvest. Nota 50.0 -> 54.7 (modelo)."
+    "nota": 55
    }
   ]
  },
@@ -22241,7 +21943,6 @@
   "reit": false,
   "nota": 55,
   "lectura": "Límite",
-  "racional": "19/11/26: Modelo 77.8 vs nota 55.0 (+42%): PENDIENTE DE REVISAR; nota sin cambios.",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 39.0,
@@ -22458,8 +22159,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 55,
-    "comentario": "FV MS 68->65. Div fwd 0,48x4. Pendiente compra de marcas de alimentacion de Unilever. Modelo 77.8 vs nota 55.0 (+42%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 55
    }
   ]
  },
@@ -22475,7 +22175,6 @@
   "reit": false,
   "nota": 55,
   "lectura": "Límite",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (55.2) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 53.0,
@@ -22653,8 +22352,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 55,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 55
    }
   ]
  },
@@ -22670,7 +22368,6 @@
   "reit": false,
   "nota": 55,
   "lectura": "Límite",
-  "racional": "Decisión usuario v29 (13 años subiendo)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 13.0,
@@ -22887,13 +22584,11 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 60,
-    "comentario": "Sin informe Morningstar (se mantienen tus valores con *). Corregido MN 2025 (16,2 -> 0,162: estaba en % y no en fraccion). Tweenvest: 0 anos subiendo (2025 incluye 1,00 EUR extraordinario). Div fwd consenso 3,12. Modelo 39.0 vs nota 60.0 (-35%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 60
    },
    {
     "fecha": "2026-11-22",
-    "nota": 55,
-    "comentario": "v29: Decisión usuario v29 (13 años subiendo) (60.0 -> 55)"
+    "nota": 55
    }
   ]
  },
@@ -22909,7 +22604,6 @@
   "reit": false,
   "nota": 54,
   "lectura": "Límite",
-  "racional": "19/11/26: Nota 56.0 -> 54.1 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 54.0,
@@ -23126,13 +22820,11 @@
   "historialNota": [
    {
     "fecha": "2026-03-16",
-    "nota": 56,
-    "comentario": "POR ADQUISICON DE KENVUE"
+    "nota": 56
    },
    {
     "fecha": "2026-11-19",
-    "nota": 54,
-    "comentario": "Compra de Kenvue cerrada (2/11/2026): datos 2025 son KMB sin Kenvue. FV MS 133->131. Div fwd 1,28x4. Nota 56.0 -> 54.1 (modelo)."
+    "nota": 54
    }
   ]
  },
@@ -23148,7 +22840,6 @@
   "reit": false,
   "nota": 53,
   "lectura": "Límite",
-  "racional": "19/11/26: Nota 0.0 -> 52.9 (modelo). Antes no tenia nota (0).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 0.0,
@@ -23365,8 +23056,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 53,
-    "comentario": "Act. FY2024-2025 (fila 2024 vacia). Dividendo congelado en 0,375/trim desde 2024. Sin informe MS. FY2026 publicado ayer, aun no en Tweenvest. Nota 0.0 -> 52.9 (modelo). Antes no tenia nota (0)."
+    "nota": 53
    }
   ]
  },
@@ -23382,7 +23072,6 @@
   "reit": false,
   "nota": 52,
   "lectura": "Límite",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (51.8) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 58.0,
@@ -23560,8 +23249,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 52,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2016-FY2026."
+    "nota": 52
    }
   ]
  },
@@ -23577,7 +23265,6 @@
   "reit": false,
   "nota": 52,
   "lectura": "Límite",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (51.8) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 54.0,
@@ -23755,8 +23442,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 52,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 52
    }
   ]
  },
@@ -23772,7 +23458,6 @@
   "reit": false,
   "nota": 50,
   "lectura": "Límite",
-  "racional": "Sin cobertura Morningstar: FV propio 100 (decisión usuario)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 70.0,
@@ -23989,13 +23674,11 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 50,
-    "comentario": "MORNINGSTAR DEJO DE CUBRIR GPC (marzo 2026): ultimo FV 132 (jul-2025) se mantiene pero esta obsoleto. Div fwd 1,0625x4. BPA 2025 0,47 (deterioros/reestructuracion). Modelo 57.5 vs nota 50.0 (+15%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 50
    },
    {
     "fecha": "2026-11-22",
-    "nota": 50,
-    "comentario": "v29: Sin cobertura Morningstar: FV propio 100 (decisión usuario) (50.0 -> 50)"
+    "nota": 50
    }
   ]
  },
@@ -24011,7 +23694,6 @@
   "reit": false,
   "nota": 50,
   "lectura": "Límite",
-  "racional": "Dividendo congelado; payout >100% (decisión usuario)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 15.0,
@@ -24228,13 +23910,11 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 55,
-    "comentario": "Act. FY2025 + est. 2026. FV MS 38->32. Dividendo CONGELADO en 2026 (0,43/trim). Modelo 61.8 vs nota 54.5 (+13%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 55
    },
    {
     "fecha": "2026-11-22",
-    "nota": 50,
-    "comentario": "v29: Dividendo congelado; payout >100% (decisión usuario) (54.5 -> 50)"
+    "nota": 50
    }
   ]
  },
@@ -24250,7 +23930,6 @@
   "reit": false,
   "nota": 47,
   "lectura": "No seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (46.8) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 57.0,
@@ -24428,8 +24107,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 47,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 47
    }
   ]
  },
@@ -24445,7 +24123,6 @@
   "reit": false,
   "nota": 45,
   "lectura": "No seguro",
-  "racional": "Decisión usuario v29",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 6.0,
@@ -24675,18 +24352,15 @@
   "historialNota": [
    {
     "fecha": "2026-06-06",
-    "nota": 55,
-    "comentario": "REBAJE CONGELA DIVIDENDO"
+    "nota": 55
    },
    {
     "fecha": "2026-11-19",
-    "nota": 55,
-    "comentario": "Anadido FY2026 (mayo; BPA -0,16 por deterioros). MS: FV 57->43 y capital allocation EXEMPLARY->STANDARD. Dividendo plano en 0,61$ desde 2025. Modelo 41.7 vs nota 55.0 (-24%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 55
    },
    {
     "fecha": "2026-11-22",
-    "nota": 45,
-    "comentario": "v29: Decisión usuario v29 (55.0 -> 45)"
+    "nota": 45
    }
   ]
  },
@@ -24702,7 +24376,6 @@
   "reit": false,
   "nota": 45,
   "lectura": "No seguro",
-  "racional": "Decisión usuario v29",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 0.0,
@@ -24919,18 +24592,15 @@
   "historialNota": [
    {
     "fecha": "2026-07-12",
-    "nota": 50,
-    "comentario": "LIMITE PORQUE TIENE COPROMISO DE CRECER. SINO SUSPENSA"
+    "nota": 50
    },
    {
     "fecha": "2026-11-19",
-    "nota": 50,
-    "comentario": "Sin informe Morningstar en Fiscal (se mantiene FV 16,7). Div fwd consenso 0,82 EUR (politica minimo 0,80). Recorte 2024 (1,00->0,80): Tweenvest 0 anos subiendo. Modelo 44.8 vs nota 50.0 (-10%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 50
    },
    {
     "fecha": "2026-11-22",
-    "nota": 45,
-    "comentario": "v29: Decisión usuario v29 (50.0 -> 45)"
+    "nota": 45
    }
   ]
  },
@@ -24946,7 +24616,6 @@
   "reit": false,
   "nota": 45,
   "lectura": "No seguro",
-  "racional": "Nota del modelo (decisión usuario)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 5.0,
@@ -25163,13 +24832,11 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 60,
-    "comentario": "Act. FY2025 + est. 2026. Sin informe MS en Fiscal.ai (FV sin cambios). Div fwd = consenso 2026. Modelo 40.3 vs nota 60.0 (-33%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 60
    },
    {
     "fecha": "2026-11-22",
-    "nota": 45,
-    "comentario": "v29: Nota del modelo (decisión usuario) (60.0 -> 45.3)"
+    "nota": 45
    }
   ]
  },
@@ -25185,7 +24852,6 @@
   "reit": false,
   "nota": 45,
   "lectura": "No seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (45.3) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 59.0,
@@ -25363,8 +25029,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 45,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 45
    }
   ]
  },
@@ -25380,7 +25045,6 @@
   "reit": false,
   "nota": 45,
   "lectura": "No seguro",
-  "racional": "Dividendo congelado en 2026: No seguro (decisión usuario)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 0.0,
@@ -25597,23 +25261,19 @@
   "historialNota": [
    {
     "fecha": "2025-09-18",
-    "nota": 55,
-    "comentario": null
+    "nota": 55
    },
    {
     "fecha": "2026-11-19",
-    "nota": 55,
-    "comentario": "Anadido FY2025. Dividendo congelado 2026 (1,64/trim). FCF no cubre div. Modelo 60.0 vs nota 54.5 (+10%): PENDIENTE."
+    "nota": 55
    },
    {
     "fecha": "2026-11-19",
-    "nota": 55,
-    "comentario": "Reproceso MN/FFO_INT. Modelo 58.7 vs nota 54.5 (+8%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 55
    },
    {
     "fecha": "2026-11-22",
-    "nota": 45,
-    "comentario": "v29: Dividendo congelado en 2026: No seguro (decisión usuario) (54.5 -> 45)"
+    "nota": 45
    }
   ]
  },
@@ -25629,7 +25289,6 @@
   "reit": false,
   "nota": 44,
   "lectura": "No seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (43.8) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 55.0,
@@ -25807,8 +25466,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 44,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2016-FY2026."
+    "nota": 44
    }
   ]
  },
@@ -25824,7 +25482,6 @@
   "reit": false,
   "nota": 42,
   "lectura": "No seguro",
-  "racional": "Alta 23/11/2026 (Dividend King): nota del modelo (42.3) sin ajuste manual.",
   "actualizado": "2026-11-23",
   "proxima": null,
   "anosSubiendo": 58.0,
@@ -26002,8 +25659,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-23",
-    "nota": 42,
-    "comentario": "Alta (Dividend King). Nota del modelo sin ajuste manual. Hist. FY2015-FY2025."
+    "nota": 42
    }
   ]
  },
@@ -26019,7 +25675,6 @@
   "reit": false,
   "nota": 40,
   "lectura": "No seguro",
-  "racional": "Baja (decisión usuario); ROIC 2023 corregido",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 0.0,
@@ -26236,23 +25891,19 @@
   "historialNota": [
    {
     "fecha": "2025-09-22",
-    "nota": 34,
-    "comentario": null
+    "nota": 34
    },
    {
     "fecha": "2026-03-31",
-    "nota": 60,
-    "comentario": "REVISAR ANTES 2027 --> PLAN ESTRategico"
+    "nota": 60
    },
    {
     "fecha": "2026-11-19",
-    "nota": 60,
-    "comentario": "Sin informe Morningstar en Fiscal (valores con * tuyos). Div fwd 1,00 EUR (politica 2024-2026). Modelo 37.4 vs nota 60.0 (-38%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 60
    },
    {
     "fecha": "2026-11-22",
-    "nota": 40,
-    "comentario": "v29: Baja (decisión usuario); ROIC 2023 corregido (60.0 -> 40)"
+    "nota": 40
    }
   ]
  },
@@ -26268,7 +25919,6 @@
   "reit": false,
   "nota": 40,
   "lectura": "No seguro",
-  "racional": "Baja (decisión usuario)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 0.0,
@@ -26485,18 +26135,15 @@
   "historialNota": [
    {
     "fecha": "2026-04-02",
-    "nota": 50,
-    "comentario": "SIN CAMBIOS"
+    "nota": 50
    },
    {
     "fecha": "2026-11-19",
-    "nota": 50,
-    "comentario": "Cotiza ahora en NYSE (antes Nasdaq); escision suspendida. FV MS 42->41. Dividendo congelado en 0,40$ desde 2019 (Tweenvest 0 anos subiendo). BPA 2025 -4,93 por deterioros. Modelo 41.1 vs nota 50.0 (-18%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 50
    },
    {
     "fecha": "2026-11-22",
-    "nota": 40,
-    "comentario": "v29: Baja (decisión usuario) (50.0 -> 40)"
+    "nota": 40
    }
   ]
  },
@@ -26512,7 +26159,6 @@
   "reit": false,
   "nota": 40,
   "lectura": "No seguro",
-  "racional": "Sube (decisión usuario)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 0.0,
@@ -26729,18 +26375,15 @@
   "historialNota": [
    {
     "fecha": "2026-07-12",
-    "nota": 35,
-    "comentario": null
+    "nota": 35
    },
    {
     "fecha": "2026-11-19",
-    "nota": 35,
-    "comentario": "FV MS 120->125. Div fwd 0,78x4. Acuerdo PFAS 5.800M$. Modelo 43.0 vs nota 35.0 (+23%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 35
    },
    {
     "fecha": "2026-11-22",
-    "nota": 40,
-    "comentario": "v29: Sube (decisión usuario) (35.0 -> 40)"
+    "nota": 40
    }
   ]
  },
@@ -26756,7 +26399,6 @@
   "reit": false,
   "nota": 37,
   "lectura": "No seguro",
-  "racional": "19/11/26: Nota 40.0 -> 36.6 (modelo).",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 0.0,
@@ -26973,13 +26615,11 @@
   "historialNota": [
    {
     "fecha": "2025-10-06",
-    "nota": 40,
-    "comentario": null
+    "nota": 40
    },
    {
     "fecha": "2026-11-19",
-    "nota": 37,
-    "comentario": "FV MS 97->104. Dividendo congelado en 0,665$ desde 2023 (Tweenvest: 0 anos subiendo). Nota 40.0 -> 36.6 (modelo)."
+    "nota": 37
    }
   ]
  },
@@ -26995,7 +26635,6 @@
   "reit": false,
   "nota": 36,
   "lectura": "No seguro",
-  "racional": "19/11/26: Modelo 49.0 vs nota 36.0 (+36%): PENDIENTE DE REVISAR; nota sin cambios.",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 0.0,
@@ -27225,8 +26864,7 @@
   "historialNota": [
    {
     "fecha": "2026-11-19",
-    "nota": 36,
-    "comentario": "Act. FY2025-2026 (GBP). RECORTE de dividendo FY2026 (0,13 -> 0,074). Sin informe Morningstar. Modelo 49.0 vs nota 36.0 (+36%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 36
    }
   ]
  },
@@ -27242,7 +26880,6 @@
   "reit": false,
   "nota": 30,
   "lectura": "No seguro",
-  "racional": "Recorte de dividendo 2026 (decisión usuario)",
   "actualizado": "2026-11-19",
   "proxima": "2027-02-17",
   "anosSubiendo": 0.0,
@@ -27459,18 +27096,15 @@
   "historialNota": [
    {
     "fecha": "2026-02-02",
-    "nota": 40,
-    "comentario": null
+    "nota": 40
    },
    {
     "fecha": "2026-11-19",
-    "nota": 40,
-    "comentario": "RECORTE dividendo -50% en 2026 (1,37->0,69). Anos subiendo se mantienen en 0 (Tweenvest dice 14, incorrecto). FV MS 90->76. Modelo 32.3 vs nota 40.0 (-19%): PENDIENTE DE REVISAR; nota sin cambios."
+    "nota": 40
    },
    {
     "fecha": "2026-11-22",
-    "nota": 30,
-    "comentario": "v29: Recorte de dividendo 2026 (decisión usuario) (40.0 -> 30)"
+    "nota": 30
    }
   ]
  }
